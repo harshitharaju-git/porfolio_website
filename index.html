@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Harshitha.R – Computer Science Student | AI &amp; ML Enthusiast</title>
+    <meta
+      name="description"
+      content="Portfolio of Harshitha.R, a Computer Science and Engineering (AI & ML) student at REVA University, Bengaluru. Explore projects, technical skills, and certifications."
+    />
+    <meta name="author" content="Harshitha.R" />
+    <meta
+      name="keywords"
+      content="Harshitha.R, Harshitha Raju, AI ML Portfolio, Computer Science Student, REVA University, Bengaluru, React Developer, Machine Learning"
+    />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Harshitha.R Portfolio" />
+    <meta property="og:title" content="Harshitha.R – Computer Science Student | AI & ML Enthusiast" />
+    <meta
+      property="og:description"
+      content="Explore the academic journey, AI/ML and web projects, technical skills, and certifications of Harshitha.R from REVA University."
+    />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Harshitha.R – Computer Science Student | AI & ML Enthusiast" />
+    <meta
+      name="twitter:description"
+      content="Explore the academic journey, AI/ML and web projects, technical skills, and certifications of Harshitha.R from REVA University."
+    />
+
+    <!-- Fonts: Plus Jakarta Sans (Display) + DM Sans (Body) + JetBrains Mono (Code/Numbers) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Harshitha.R",
+        "jobTitle": "Computer Science Student | AI & Machine Learning Enthusiast",
+        "email": "mailto:harshitha@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bengaluru",
+          "addressRegion": "Karnataka",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "REVA University"
+        },
+        "sameAs": [
+          "https://linkedin.com/in/harshitha-raju-6535a1384/",
+          "https://github.com/harshitharaju-git"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash on load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('hr-portfolio-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-zinc-50 text-zinc-900 dark:bg-[#09090D] dark:text-zinc-100 antialiased selection:bg-violet-500/20 selection:text-violet-600 dark:selection:text-violet-300 transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
