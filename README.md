@@ -13,8 +13,8 @@ Built with React, TypeScript, Tailwind CSS, Vite, Lucide Icons, and a serverless
 - **Hero Section** with animated role typing, portrait showcase, social links, and direct resume download
 - **About & Education Timeline** presenting academic background at REVA University, Reva PU College, and Bharathi Public School
 - **Technical Skills** organized into Languages, Frameworks & Libraries, Database & Backend, and Developer Tools
-- **Projects Gallery** featuring *WanderSphere*, *Vehicle Rental System*, and *TaskFlow – Smart To-Do List Application*
-- **Certifications** with interactive credential preview modals for NPTEL, IBM, IDM, and Google for Startups
+- **Projects Gallery** featuring *SkillSync AI* (with GitHub, LinkedIn post, and live Vercel demo), *WanderSphere*, *Vehicle Rental System*, and *TaskFlow – Smart To-Do List Application*
+- **Certifications** showcasing 6 verified credentials with visual thumbnails, interactive modal previews, original PDF links, and Credly badge verification for *NPTEL (IIT Madras)*, *IBM Skills Network* (3 Python certifications), *NIELIT Calicut*, and *Google for Startups*
 - **My Resume** section connected to `public/resume.pdf` with one-click download and in-app PDF viewer
 - **Contact Form** backed by `/api/contact` with client & server validation, honeypot spam protection, rate limiting, and optional email forwarding
 
@@ -32,13 +32,16 @@ Built with React, TypeScript, Tailwind CSS, Vite, Lucide Icons, and a serverless
 ## Project Structure
 
 ```text
-harshitha-portfolio/
+porfolio_website/
 ├── api/
 │   └── contact.ts             # Vercel serverless contact form handler
 ├── public/
-│   └── resume.pdf             # Replace with your personal one-page PDF resume
+│   ├── assets/
+│   │   ├── aistudio/          # Profile photo and original certificate PDFs/images
+│   │   └── certificates/      # Rendered PNG previews for NPTEL & NIELIT PDFs
+│   └── resume.pdf             # One-page downloadable PDF resume
 ├── src/
-│   ├── assets/images/         # Portrait and project showcase images
+│   ├── assets/images/         # Project showcase images
 │   ├── components/            # Navbar, ThemeToggle, TypingText, Modals, Footer
 │   ├── data/
 │   │   └── portfolioData.ts   # Centralized portfolio copy, project links & certs
@@ -86,7 +89,7 @@ harshitha-portfolio/
 
 ## Deployment on Vercel
 
-1. Push this repository to GitHub (`https://github.com/harshitharaju-git/harshitha-portfolio`).
+1. Push this repository to GitHub (`https://github.com/harshitharaju-git/porfolio_website`).
 2. Import the repository in [Vercel](https://vercel.com/).
 3. Vercel automatically detects **Vite** via `vercel.json` (`npm run build` -> `dist/`).
 4. Add optional environment variables (`RESEND_API_KEY` or `FORMSPREE_FORM_ID`) in Vercel Project Settings if desired.
