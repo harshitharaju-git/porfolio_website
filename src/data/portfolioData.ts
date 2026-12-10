@@ -196,10 +196,11 @@ export const PROJECTS: ProjectItem[] = [
     id: 'skillsync-ai',
     title: 'SkillSync AI',
     description:
-      'An AI-powered skill alignment and career readiness web application designed to help users explore, organize, and bridge technical competencies through a clean interactive interface.',
+      'An AI-powered career intelligence platform featuring PDF and DOCX resume parsing, weighted skill-match readiness scoring, gap analysis, and 4-phase learning roadmaps.',
     technologies: null,
     technologyNote: 'Deployed AI web application · Live demo available',
-    visualType: 'skillsync',
+    imagePath: '/assets/aistudio/Screenshot__53__b268eb5e.png',
+    visualType: 'image',
     githubUrl: 'https://github.com/harshitharaju-git/skillsync-ai',
     liveUrl: 'https://skillsync-virid.vercel.app/',
     linkedinUrl: 'https://lnkd.in/p/duU6pghP',
@@ -210,7 +211,8 @@ export const PROJECTS: ProjectItem[] = [
     description:
       'A web-based travel exploration project designed to provide users with an engaging platform to explore travel destinations through an interactive and user-friendly interface.',
     technologies: ['HTML', 'CSS', 'JavaScript'],
-    visualType: 'wandersphere',
+    imagePath: '/assets/aistudio/image_5f857f35.png',
+    visualType: 'image',
     githubUrl: 'https://github.com/harshitharaju-git/WanderSphere-travel',
     liveUrl: '',
   },

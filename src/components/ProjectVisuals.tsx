@@ -145,14 +145,14 @@ export function ProjectVisuals({ project }: ProjectVisualsProps) {
 
   if (project.imagePath && !imageFailed) {
     return (
-      <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-100 dark:bg-zinc-900">
+      <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-800 bg-zinc-100 dark:bg-zinc-900">
         <img
           src={project.imagePath}
           alt={`${project.title} showcase`}
           referrerPolicy="no-referrer"
           loading="lazy"
           onError={() => setImageFailed(true)}
-          className="h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
+          className="h-full w-full object-cover object-top transition-transform duration-300 ease-out group-hover:scale-[1.03]"
         />
       </div>
     );
