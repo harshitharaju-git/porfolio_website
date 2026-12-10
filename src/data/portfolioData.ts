@@ -67,10 +67,10 @@ export interface CertificationItem {
   title: string;
   issuer: string;
   focus: string;
-  /**
-   * Replace with actual certificate image or PDF path in /public/certificates/
-   * when uploading scanned or digital credentials.
-   */
+  issuedDate?: string;
+  credentialId?: string;
+  verifyUrl?: string;
+  previewImageUrl?: string;
   assetUrl: string;
   assetType: 'placeholder' | 'image' | 'pdf';
 }
@@ -225,35 +225,64 @@ export const PROJECTS: ProjectItem[] = [
 
 export const CERTIFICATIONS: CertificationItem[] = [
   {
-    id: 'nptel',
-    title: 'NPTEL Certification',
-    issuer: 'NPTEL (National Programme on Technology Enhanced Learning)',
-    focus: 'Academic technical coursework certification',
-    assetUrl: '',
-    assetType: 'placeholder',
+    id: 'nptel-pdsa-python',
+    title: 'Programming, Data Structures and Algorithms using Python',
+    issuer: 'NPTEL · IIT Madras (MoE, Govt. of India)',
+    focus: '8-week online certification covering Python programming, data structures, and algorithms.',
+    issuedDate: 'Jul – Sep 2026',
+    credentialId: 'NPTEL26CS109S272700251',
+    previewImageUrl: '/assets/certificates/nptel_pdsa_python.png',
+    assetUrl: '/assets/aistudio/NOC26CS109S272700251_06646d91.pdf',
+    assetType: 'pdf',
   },
   {
-    id: 'ibm',
-    title: 'IBM Course Certifications',
-    issuer: 'IBM Skills / Coursera',
-    focus: 'Foundational computing and applied technology modules',
-    assetUrl: '',
-    assetType: 'placeholder',
+    id: 'ibm-python-data-science',
+    title: 'Python for Data Science',
+    issuer: 'IBM Skills Network',
+    focus: 'Foundational Python programming for data science and numerical computing.',
+    issuedDate: 'Apr 21, 2026',
+    verifyUrl: 'https://www.credly.com/badges/0d9d555e-ed3e-4e9b-9109-81487d41f4c1',
+    assetUrl: '/assets/aistudio/ibm2_1d2752fe.jpeg',
+    assetType: 'image',
   },
   {
-    id: 'idm-python',
-    title: 'Python for Data Science – IDM',
-    issuer: 'IDM',
-    focus: 'Python programming applied to data science workflows',
-    assetUrl: '',
-    assetType: 'placeholder',
+    id: 'ibm-data-analysis',
+    title: 'Data Analysis Using Python',
+    issuer: 'IBM Skills Network',
+    focus: 'Intermediate data wrangling, exploratory analysis, and statistical modeling in Python.',
+    issuedDate: 'Apr 18, 2026',
+    verifyUrl: 'https://www.credly.com/badges/0ffaa8e2-e1c5-42a7-bda9-8d9194dfce2c',
+    assetUrl: '/assets/aistudio/ibm3_cbdef228.jpeg',
+    assetType: 'image',
+  },
+  {
+    id: 'ibm-data-visualization',
+    title: 'Data Visualization Using Python',
+    issuer: 'IBM Skills Network',
+    focus: 'Intermediate visual storytelling and charting workflows using Python libraries.',
+    issuedDate: 'Apr 18, 2026',
+    verifyUrl: 'https://www.credly.com/badges/d73e8b36-5fef-49fa-8876-283632c37d57',
+    assetUrl: '/assets/aistudio/ibm1_ac083d9d.jpeg',
+    assetType: 'image',
+  },
+  {
+    id: 'nielit-python-beginners',
+    title: 'Python for Beginners',
+    issuer: 'NIELIT Calicut (MeitY, Govt. of India)',
+    focus: '5-day (10-hour) online certification program covering core Python fundamentals.',
+    issuedDate: 'Feb 17, 2026',
+    credentialId: 'OLC 52305',
+    previewImageUrl: '/assets/certificates/nielit_python_beginners.png',
+    assetUrl: '/assets/aistudio/nielit_67d92832.pdf',
+    assetType: 'pdf',
   },
   {
     id: 'google-startup-school',
-    title: 'Google for Startups – Startup School: Prompt to Prototype',
+    title: 'Startup School: Prompt to Prototype',
     issuer: 'Google for Startups',
-    focus: 'Rapid AI-assisted product ideation and prototyping',
-    assetUrl: '',
-    assetType: 'placeholder',
+    focus: 'Certificate of Completion for rapid AI-assisted product ideation and prototyping.',
+    issuedDate: 'Jan 1, 2026',
+    assetUrl: '/assets/aistudio/WhatsApp_Image_2026-10-31_at_18.10.03_8e1899c8.jpeg',
+    assetType: 'image',
   },
 ];
