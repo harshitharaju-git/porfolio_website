@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ExternalLink, Github } from 'lucide-react';
+import { ExternalLink, Github, Linkedin } from 'lucide-react';
 import { PROJECTS, type ProjectItem } from '../data/portfolioData';
 import { SectionHeader } from '../components/SectionHeader';
 import { ProjectVisuals } from '../components/ProjectVisuals';
@@ -20,7 +20,7 @@ export function ProjectsSection() {
           description="Practical software builds combining user-centered design, structured workflows, and modern web technologies."
         />
 
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
           {PROJECTS.map((project) => (
             <article
               key={project.id}
@@ -75,6 +75,19 @@ export function ProjectsSection() {
                       <Github className="h-3.5 w-3.5" aria-hidden="true" />
                       <span>GitHub Repo</span>
                     </button>
+                  )}
+
+                  {project.linkedinUrl && (
+                    <a
+                      href={project.linkedinUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`${project.title} LinkedIn post`}
+                      className="inline-flex min-h-[40px] flex-1 items-center justify-center gap-1.5 rounded-lg border border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-900/70 px-3.5 py-2 text-xs font-semibold text-zinc-800 dark:text-zinc-200 hover:border-violet-500/50 hover:text-violet-600 dark:hover:text-violet-400 transition-colors whitespace-nowrap"
+                    >
+                      <Linkedin className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>LinkedIn Post</span>
+                    </a>
                   )}
 
                   {project.liveUrl && (

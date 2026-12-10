@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Compass, Layers, MapPin } from 'lucide-react';
+import { Compass, Layers, MapPin, Sparkles } from 'lucide-react';
 import type { ProjectItem } from '../data/portfolioData';
 
 interface ProjectVisualsProps {
@@ -8,6 +8,70 @@ interface ProjectVisualsProps {
 
 export function ProjectVisuals({ project }: ProjectVisualsProps) {
   const [imageFailed, setImageFailed] = useState(false);
+
+  if (project.visualType === 'skillsync') {
+    return (
+      <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-zinc-200 dark:border-zinc-800 bg-gradient-to-br from-[#0F101A] via-[#151428] to-[#1D1636] p-5 flex flex-col justify-between select-none">
+        {/* Subtle neural alignment network */}
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 400 260"
+          className="absolute inset-0 h-full w-full opacity-25 pointer-events-none"
+          fill="none"
+        >
+          <path
+            d="M40 200 L145 120 L255 150 L360 65"
+            stroke="#8B5CF6"
+            strokeWidth="1.2"
+            strokeDasharray="4 4"
+          />
+          <circle cx="145" cy="120" r="34" stroke="#6366F1" strokeWidth="0.9" />
+          <circle cx="255" cy="150" r="26" stroke="#A78BFA" strokeWidth="0.9" />
+          <circle cx="360" cy="65" r="18" stroke="#818CF8" strokeWidth="0.9" />
+        </svg>
+
+        <div className="relative z-10 flex items-center justify-between text-xs text-zinc-300">
+          <span className="inline-flex items-center gap-1.5 font-medium tracking-wide">
+            <Sparkles className="h-3.5 w-3.5 text-violet-400" aria-hidden="true" />
+            SkillSync AI
+          </span>
+          <span className="font-mono text-[11px] text-zinc-400">Live Web App</span>
+        </div>
+
+        <div className="relative z-10 grid grid-cols-3 gap-2.5 my-auto pt-4">
+          <div className="col-span-2 rounded-lg border border-white/10 bg-white/5 p-3">
+            <p className="text-[11px] font-medium text-violet-300 mb-2">
+              Skill Alignment Matrix
+            </p>
+            <div className="space-y-2">
+              <div className="h-2 w-5/6 rounded bg-violet-400/35" />
+              <div className="h-2 w-2/3 rounded bg-indigo-400/25" />
+              <div className="h-2 w-3/4 rounded bg-white/15" />
+            </div>
+          </div>
+          <div className="rounded-lg border border-white/10 bg-violet-500/15 p-3 flex flex-col justify-between">
+            <div className="h-4 w-4 rounded border border-violet-300/40 bg-violet-400/25" />
+            <div className="space-y-1.5">
+              <div className="h-1.5 w-full rounded bg-white/25" />
+              <div className="h-1.5 w-3/4 rounded bg-white/15" />
+            </div>
+          </div>
+          <div className="col-span-3 rounded-lg border border-white/10 bg-white/5 p-2.5 flex items-center justify-between">
+            <div className="flex items-center gap-2">
+              <div className="h-2.5 w-2.5 rounded-sm bg-violet-400/70" />
+              <div className="h-1.5 w-24 rounded bg-white/25" />
+            </div>
+            <div className="h-5 w-16 rounded bg-violet-500/35 border border-violet-400/40" />
+          </div>
+        </div>
+
+        <div className="relative z-10 flex items-center justify-between text-[11px] text-zinc-400 pt-2 border-t border-white/10">
+          <span>AI Skill &amp; Career Synchronization</span>
+          <span className="font-mono">Vercel Live</span>
+        </div>
+      </div>
+    );
+  }
 
   if (project.visualType === 'wandersphere') {
     return (

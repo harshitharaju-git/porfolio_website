@@ -50,7 +50,7 @@ export interface ProjectItem {
   technologies: string[] | null;
   technologyNote?: string;
   imagePath?: string;
-  visualType: 'wandersphere' | 'image';
+  visualType: 'wandersphere' | 'skillsync' | 'image';
   /**
    * Replace empty string with the actual GitHub repository URL when ready,
    * e.g. "https://github.com/harshitharaju-git/wandersphere"
@@ -60,6 +60,10 @@ export interface ProjectItem {
    * Replace empty string with the actual deployed Live Demo URL when available.
    */
   liveUrl: string;
+  /**
+   * Optional LinkedIn showcase or announcement post URL.
+   */
+  linkedinUrl?: string;
 }
 
 export interface CertificationItem {
@@ -188,6 +192,18 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 ];
 
 export const PROJECTS: ProjectItem[] = [
+  {
+    id: 'skillsync-ai',
+    title: 'SkillSync AI',
+    description:
+      'An AI-powered skill alignment and career readiness web application designed to help users explore, organize, and bridge technical competencies through a clean interactive interface.',
+    technologies: null,
+    technologyNote: 'Deployed AI web application · Live demo available',
+    visualType: 'skillsync',
+    githubUrl: 'https://github.com/harshitharaju-git/skillsync-ai',
+    liveUrl: 'https://skillsync-virid.vercel.app/',
+    linkedinUrl: 'https://lnkd.in/p/duU6pghP',
+  },
   {
     id: 'wandersphere',
     title: 'WanderSphere',
